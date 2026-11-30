@@ -1,0 +1,24 @@
+{
+  "name": "hub-de-leitura-ui",
+  "version": "1.0.0",
+  "description": "Automação de testes do hub de leitura",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Tamie2025/hub-de-leitura-ui.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Tamie2025/hub-de-leitura-ui/issues"
+  },
+  "homepage": "https://github.com/Tamie2025/hub-de-leitura-ui#readme",
+  "dependencies": {
+    "cypress": "^16.4.0"
+  }
+}
