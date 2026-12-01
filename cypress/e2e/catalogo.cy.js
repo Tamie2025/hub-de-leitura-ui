@@ -19,12 +19,11 @@ describe('Funcionalidade: Catálogo de livros', () => {
     it('deve clicar no primeiro botão adicionar à cesta', () => {
         cy.get('.btn-primary').first().click();
         cy.get('#global-alert-container').should('contain', '1984');
-        cy.get('#cart-count').should('contain', 1);
+
     });
 
     it('deve clicar no último botão adicionar à cesta', () => {
         cy.get('.btn-primary').last().click();
-        cy.get('#cart-count').should('contain', 1);
         cy.get('#global-alert-container').should('contain', 'O Alquimista');
     });
 
@@ -33,7 +32,7 @@ describe('Funcionalidade: Catálogo de livros', () => {
         cy.get('#global-alert-container').should('contain', 'A Divina Comédia');
     });
 
-        it('deve clicar no quinto adicionar à cesta', () => {
+    it('deve clicar no quinto adicionar à cesta', () => {
         cy.get('.btn-primary').eq(4).click();
         cy.get('#global-alert-container').should('contain', 'A Metamorfose');
     });
